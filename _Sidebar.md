@@ -1,2 +1,2 @@
-* [Home](/Home)
-* [Design](/Design)
+* [Home](./Home)
+* [Design](./Design)
