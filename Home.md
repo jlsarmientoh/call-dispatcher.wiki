@@ -3,6 +3,7 @@
 Here you can find technical details of this project.
 
 * [Design](./Design)
+* [Test Coverage](./Test-Coverage)
 
 ## Technology Stack
 
